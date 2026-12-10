@@ -1,7 +1,13 @@
 import OMAReductions.R_oeis_a047949_R2_H2_R1
 
--- Step oeis-a047949.R2.H2.R1.H1: finite window (reduction oeis-a047949.R2.H2.R1)
--- Credit: @AaronChapman
+namespace oeis_a047949_R2_H2_R1_H1Proof
 
-theorem OMA.solution : OMA.R_oeis_a047949_R2_H2_R1.H1 :=
+private theorem target_proof :
+    OMA.R_oeis_a047949_R2_H2_R1.H1 :=
   OMA.R_oeis_a047949_R2_H2_R1.H1_holds
+
+end oeis_a047949_R2_H2_R1_H1Proof
+
+theorem OMA.solution :
+    OMA.R_oeis_a047949_R2_H2_R1.H1 :=
+  oeis_a047949_R2_H2_R1_H1Proof.target_proof

@@ -1,4 +1,13 @@
 import OMAReductions.R_oeis_a383580_R2
 
-theorem OMA.solution : OMA.R_oeis_a383580_R2.H1 := by
-  exact OMA.R_oeis_a383580_R2.lower_half_proved
+namespace oeis_a383580_R2_H1Proof
+
+private theorem target_proof :
+    SignedWeights.H1 :=
+  SignedWeights.lower_half_proved
+
+end oeis_a383580_R2_H1Proof
+
+theorem OMA.solution :
+    SignedWeights.H1 :=
+  oeis_a383580_R2_H1Proof.target_proof

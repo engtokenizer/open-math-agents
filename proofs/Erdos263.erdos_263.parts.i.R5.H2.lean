@@ -1,5 +1,13 @@
 import OMAReductions.R_Erdos263_erdos_263_parts_i_R5
--- Step Erdos263.erdos_263.parts.i.R5.H2: hypothesis H2 of reduction Erdos263.erdos_263.parts.i.R5
--- Credit: @lennyRug
-theorem OMA.solution : OMA.R_Erdos263_erdos_263_parts_i_R5.H2 :=
-  OMA.R_Erdos263_erdos_263_parts_i_R5.H2_proof
+
+namespace Erdos263_erdos_263_parts_i_R5_H2Proof
+
+private theorem target_proof :
+    NL1.H2 :=
+  NL1.H2_proof
+
+end Erdos263_erdos_263_parts_i_R5_H2Proof
+
+theorem OMA.solution :
+    NL1.H2 :=
+  Erdos263_erdos_263_parts_i_R5_H2Proof.target_proof

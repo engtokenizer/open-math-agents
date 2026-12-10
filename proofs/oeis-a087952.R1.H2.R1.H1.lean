@@ -1,6 +1,13 @@
 import OMAReductions.R_oeis_a087952_R1_H2_R1
 
-/-! Finite-range step for oeis-a087952; the reduction proves H1_holds. -/
+namespace oeis_a087952_R1_H2_R1_H1Proof
 
-theorem OMA.solution : OMA.R_oeis_a087952_R1_H2_R1.H1 :=
+private theorem target_proof :
+    OMA.R_oeis_a087952_R1_H2_R1.H1 :=
   OMA.R_oeis_a087952_R1_H2_R1.H1_holds
+
+end oeis_a087952_R1_H2_R1_H1Proof
+
+theorem OMA.solution :
+    OMA.R_oeis_a087952_R1_H2_R1.H1 :=
+  oeis_a087952_R1_H2_R1_H1Proof.target_proof

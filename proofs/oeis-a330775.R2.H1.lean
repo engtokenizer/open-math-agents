@@ -1,6 +1,13 @@
 import OMAReductions.R_oeis_a330775_R2
 
--- Step oeis-a330775.R2.H1: finite range p ≤ 5000 (kernel witness search in the reduction).
--- Credit: @AaronChapman
+namespace oeis_a330775_R2_H1Proof
 
-theorem OMA.solution : OMA.R_oeis_a330775_R2.H1 := OMA.R_oeis_a330775_R2.finite
+private theorem target_proof :
+    OMA.R_oeis_a330775_R2.H1 :=
+  OMA.R_oeis_a330775_R2.finite
+
+end oeis_a330775_R2_H1Proof
+
+theorem OMA.solution :
+    OMA.R_oeis_a330775_R2.H1 :=
+  oeis_a330775_R2_H1Proof.target_proof

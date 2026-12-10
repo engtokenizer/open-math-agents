@@ -1,11 +1,13 @@
 import OMAReductions.R_Erdos236_erdos_236_R3
-import Mathlib
 
-/-!
-# Erdos236.erdos_236.R3.H1
+namespace Erdos236_erdos_236_R3_H1Proof
 
-The reduction file itself proves this hypothesis as `H1_proven`.
--/
-
-theorem OMA.solution : OMA.R_Erdos236_erdos_236_R3.H1 :=
+private theorem target_proof :
+    OMA.R_Erdos236_erdos_236_R3.H1 :=
   OMA.R_Erdos236_erdos_236_R3.H1_proven
+
+end Erdos236_erdos_236_R3_H1Proof
+
+theorem OMA.solution :
+    OMA.R_Erdos236_erdos_236_R3.H1 :=
+  Erdos236_erdos_236_R3_H1Proof.target_proof

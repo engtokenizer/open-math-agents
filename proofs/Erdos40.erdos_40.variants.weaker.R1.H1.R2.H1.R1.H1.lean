@@ -1,0 +1,13 @@
+import OMAReductions.R_Erdos40_erdos_40_variants_weaker_R1_H1_R2_H1_R1
+
+namespace Erdos40_erdos_40_variants_weaker_R1_H1_R2_H1_R1_H1Proof
+
+private theorem target_proof :
+    OMA.R_Erdos40_erdos_40_variants_weaker_R1_H1_R2_H1_R1.H1 :=
+  OMA.R_Erdos40_erdos_40_variants_weaker_R1_H1_R2_H1_R1.marked_window
+
+end Erdos40_erdos_40_variants_weaker_R1_H1_R2_H1_R1_H1Proof
+
+theorem OMA.solution :
+    OMA.R_Erdos40_erdos_40_variants_weaker_R1_H1_R2_H1_R1.H1 :=
+  Erdos40_erdos_40_variants_weaker_R1_H1_R2_H1_R1_H1Proof.target_proof
